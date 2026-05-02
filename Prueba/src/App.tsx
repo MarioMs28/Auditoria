@@ -9,7 +9,7 @@ function App() {
 
   return (
     <>
-    <h1 className="txt-3x1 font bold text-blue-500" >Hola tailwind </h1>
+    <h1 className="txt-3x1 font bold text-blue-500" >Hola Soy Mario </h1>
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
